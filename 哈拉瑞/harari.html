@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人工智慧時代下的自我理解：深度學習指南 心得</title>
+    <!-- 引入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts - Inter 字體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 min-h-screen p-8 flex justify-center items-center">
+    <!-- 主內容區塊，使用 flexbox 居中，並設定最大寬度 -->
+    <div id="main-content" class="max-w-4xl w-full mx-auto bg-gray-800 p-8 md:p-12 rounded-xl shadow-2xl space-y-12">
+        
+        <!-- 網頁標題 -->
+        <header class="text-center space-y-4">
+            <h1 class="text-4xl sm:text-5xl font-bold text-teal-400">
+                人工智慧時代下的自我理解
+            </h1>
+            <h2 class="text-xl sm:text-2xl font-light text-gray-400">
+                — 深度學習指南 心得筆記
+            </h2>
+        </header>
+
+        <!-- 新增的嵌入式音訊播放器 -->
+        <section id="embedded-audio" class="flex flex-col items-center p-4 bg-gray-700 rounded-lg shadow-inner">
+            <p class="text-sm font-semibold text-gray-400 mb-2">講座錄音精華</p>
+            <!-- 嵌入式 Google Drive 音訊播放器，使用 iframe 確保相容性 -->
+            <iframe src="https://drive.google.com/file/d/1TdZwxoYB3LGedCcrobPxve8pfjiTqVtv/preview" width="100%" height="150" allow="autoplay" class="rounded-lg border-none shadow-md"></iframe>
+        </section>
+
+        <!-- 兩位專家的照片及簡介 -->
+        <div id="experts-container" class="flex flex-col md:flex-row justify-center items-center my-8 space-y-8 md:space-y-0 md:space-x-8">
+            <!-- Yuval Noah Harari 教授 -->
+            <a href="#" class="flex flex-col items-center cursor-pointer hover:opacity-80 transition-opacity"
+               data-type="bio"
+               data-bio-title="Yuval Noah Harari"
+               data-bio-content="劍橋大學歷史學家和未來學家，著有《人類大歷史》、《人類大命運》等暢銷書。他以宏觀視角探討人類歷史與未來走向，特別關注科技對人類社會、倫理與生存的衝擊。">
+                <img
+                    src="yuval_noah_harari.png"
+                    alt="哈拉瑞教授的肖像"
+                    class="w-32 h-32 rounded-full border-4 border-teal-400 object-cover"
+                />
+                <div class="mt-4">
+                    <p class="font-bold text-lg text-white">Yuval Noah Harari</p>
+                    <p class="text-sm text-gray-400">劍橋大學傑出研究員</p>
+                </div>
+            </a>
+            <!-- Cheng Lesong (程樂松) 教授 -->
+            <a href="#" class="flex flex-col items-center cursor-pointer hover:opacity-80 transition-opacity"
+               data-type="bio"
+               data-bio-title="Cheng Lesong (程樂松)"
+               data-bio-content="北京大學哲學系教授，專長為中國哲學與道家思想。他以東方智慧為基礎，探討現代社會的倫理困境與人文價值，在面對科技衝擊時，強調保持謙遜與內省的重要性。">
+                <img
+                    src="chung_lung.png"
+                    alt="程樂松教授的肖像"
+                    class="w-32 h-32 rounded-full border-4 border-teal-400 object-cover"
+                />
+                <div class="mt-4">
+                    <p class="font-bold text-lg text-white">Cheng Lesong (程樂松)</p>
+                    <p class="text-sm text-gray-400">北京大學哲學系主任</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- 第一個主題區塊：東西方智慧的融合與互補 -->
+        <section class="space-y-6">
+            <h3 class="text-2xl sm:text-3xl font-bold text-blue-400">
+                東西方智慧的融合與互補
+            </h3>
+            <p class="text-base sm:text-lg leading-relaxed">
+                我覺得這場談判最有趣的地方，是 Harari 以西方歷史學家和未來學家的視角，點出 AI 革命的巨大衝擊與潛在危險，而 Cheng Lesong (程樂松) 教授則以東方道家哲學的智慧，為此提供了一種審慎而深刻的回應，由東西方文化相互激盪而產生的觀點。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed">
+                Harari 提出 AI 具備「能動性」(agency)，能夠自我學習和決策，甚至可能發展出新的超智慧實體。他對全球領袖缺乏責任感、AI 競賽的惡性循環，以及 AI 可能因缺乏情感和道德規範而造成災難性後果的擔憂，都極具警示作用。其中有一點特別諷刺，當各家科技公司因為彼此的不信任而展開AI競賽，在此低信任度的基礎下，竟然要我們去相信一個比人類更難了解，且近乎沒有同情心、情緒的語言模型，我覺得這就有點好笑了。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed">
+                而我認為 Cheng Lesong (程樂松) 教授的觀點更具人性化。他強調人類的「缺陷」、情感和侷限性，正是我們區別於機器的關鍵。道家思想的「謙遜」與「開放」，提醒我們在面對未知時，應保持敬畏與反思，而非盲目追逐效率和競爭。這種「適度樂觀」的態度，為 Harari 的謹慎提供了另一種平衡的視角。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed font-semibold text-gray-300">
+                可以說，Harari 提出了嚴峻的「問題」，而 Cheng Lesong (程樂松) 教授則從東方智慧中提供了一種「心態上的解方」。
+            </p>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-gray-700">
+
+        <!-- 第二個主題區塊：AI 時代下「理解」的重要性 -->
+        <section class="space-y-6">
+            <h3 class="text-2xl sm:text-3xl font-bold text-blue-400">
+                AI 時代下「理解」的重要性
+            </h3>
+            <p class="text-base sm:text-lg leading-relaxed">
+                講座主題「理解自我」貫穿始終。Harari 認為，歷史研究是人類的「集體治療」，其核心在於幫助我們理解過去的「黑暗篇章」和現在的問題根源。在 AI 時代，這種「理解」變得前所未有的迫切。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed">
+                當 AI 越來越強大，人類將面臨「遊戲結束」的困境，因為我們可能會被自己創造出的、比我們更智慧的實體所超越。此時，我們需要重新定義智慧的本質。Harari 提出的「人類本質最終在於感覺而非智力」的觀點，為我們提供了新的思考方向。如果人類的核心價值是情感、是感受、是與他人建立連結的能力，那麼即使 AI 在智力上全面超越我們，我們依然擁有獨特的、不可被取代的價值。
+            </p>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-gray-700">
+
+        <!-- 第三個主題區塊：對「信任」的深刻反思 -->
+        <section class="space-y-6">
+            <h3 class="text-2xl sm:text-3xl font-bold text-blue-400">
+                對「信任」的深刻反思
+            </h3>
+            <p class="text-base sm:text-lg leading-relaxed">
+                Harari 和 Cheng Lesong (程樂松) 教授都探討了「信任」這個關鍵概念。從人類歷史上部落、國家之間的信任建立，到 AI 時代如何信任一個沒有情感、沒有意識的「非人類智能」，這是一個巨大的轉變。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed">
+                Harari 提出的「AI 可能取代人類成為宗教和法律文本的最終詮釋者」的觀點，是對人類社會最根本的權威和信任體系的挑戰。如果我們將對真理或正義的最終判斷權交給 AI，人類將面臨前所未有的倫理問題。
+            </p>
+            <p class="text-base sm:text-lg leading-relaxed">
+                這場講座提供了一幅 AI 時代下，人類社會可能走向繁榮。它不僅指出了 AI 技術帶來的巨大風險，也重新喚起了我們對人類本質、價值觀和倫理責任的深刻反思。這是一場極具啟發性的對談，我個人也認為不僅是專家，應該是所有人都要參與這方面的討論及反思。
+            </p>
+        </section>
+
+        <!-- 新增的圖片區塊，圖片點擊後可放大 -->
+        <section id="image-gallery" class="space-y-6">
+            <h3 class="text-2xl sm:text-3xl font-bold text-blue-400">
+                關於講座與哲學的思考
+            </h3>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <a href="#" class="w-full md:w-1/3 cursor-pointer hover:scale-105 transition-transform"
+                   data-type="image"
+                   data-src="harari_and_western_thought.png"
+                   data-alt="哈拉瑞演講中的思考">
+                    <img
+                        src="harari_and_western_thought.png"
+                        alt="哈拉瑞演講中的思考"
+                        class="w-full rounded-xl shadow-lg object-cover"
+                    />
+                </a>
+                <a href="#" class="w-full md:w-1/3 cursor-pointer hover:scale-105 transition-transform"
+                   data-type="image"
+                   data-src="chung_and_eastern_wisdom.png"
+                   data-alt="莊子與道家哲學意象">
+                    <img
+                        src="chung_and_eastern_wisdom.png"
+                        alt="莊子與道家哲學意象"
+                        class="w-full rounded-xl shadow-lg object-cover"
+                    />
+                </a>
+                <a href="#" class="w-full md:w-1/3 cursor-pointer hover:scale-105 transition-transform"
+                   data-type="image"
+                   data-src="dialogue_human_and_ai.png"
+                   data-alt="人類與AI的未來對話">
+                    <img
+                        src="dialogue_human_and_ai.png"
+                        alt="人類與AI的未來對話"
+                        class="w-full rounded-xl shadow-lg object-cover"
+                    />
+                </a>
+            </div>
+        </section>
+
+        <!-- 頁腳 -->
+        <footer class="text-center text-sm text-gray-500 mt-12">
+            <p>© 2024 人工智慧時代下的自我理解。本網頁為用戶心得筆記整理。</p>
+        </footer>
+    </div>
+
+    <!-- 彈出式對話框 (Modal) 結構 -->
+    <div id="main-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 flex items-center justify-center hidden">
+        <div class="bg-gray-800 p-8 rounded-xl shadow-2xl max-w-lg w-full relative">
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-gray-400 hover:text-white text-2xl leading-none">&times;</button>
+            
+            <!-- 專家簡介內容區塊 (預設顯示) -->
+            <div id="bio-content-container" class="hidden">
+                <h3 id="modal-title" class="text-3xl font-bold text-teal-400 mb-4"></h3>
+                <p id="modal-content" class="text-lg leading-relaxed text-gray-300"></p>
+            </div>
+            
+            <!-- 圖片放大顯示區塊 (預設隱藏) -->
+            <div id="image-display-container" class="hidden">
+                <img id="modal-image" class="max-h-[80vh] w-auto mx-auto rounded-xl shadow-lg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 獲取 DOM 元素
+        const mainContent = document.getElementById('main-content');
+        const mainModal = document.getElementById('main-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const bioContentContainer = document.getElementById('bio-content-container');
+        const imageDisplayContainer = document.getElementById('image-display-container');
+        const modalTitle = document.getElementById('modal-title');
+        const modalContent = document.getElementById('modal-content');
+        const modalImage = document.getElementById('modal-image');
+
+        // 點擊事件監聽器，處理專家照片和底部圖片
+        mainContent.addEventListener('click', (event) => {
+            event.preventDefault(); // 防止連結跳轉
+            const target = event.target.closest('a');
+            if (target) {
+                const dataType = target.getAttribute('data-type');
+                if (dataType === 'bio') {
+                    // 顯示專家簡介
+                    const title = target.getAttribute('data-bio-title');
+                    const content = target.getAttribute('data-bio-content');
+                    if (title && content) {
+                        modalTitle.textContent = title;
+                        modalContent.textContent = content;
+                        bioContentContainer.classList.remove('hidden');
+                        imageDisplayContainer.classList.add('hidden');
+                        mainModal.classList.remove('hidden');
+                    }
+                } else if (dataType === 'image') {
+                    // 顯示放大圖片
+                    const src = target.getAttribute('data-src');
+                    const alt = target.getAttribute('data-alt');
+                    if (src) {
+                        modalImage.src = src;
+                        modalImage.alt = alt;
+                        bioContentContainer.classList.add('hidden');
+                        imageDisplayContainer.classList.remove('hidden');
+                        mainModal.classList.remove('hidden');
+                    }
+                }
+            }
+        });
+
+        // 點擊關閉按鈕或對話框外部時隱藏對話框
+        closeModalBtn.addEventListener('click', () => {
+            mainModal.classList.add('hidden');
+        });
+
+        mainModal.addEventListener('click', (event) => {
+            if (event.target === mainModal) {
+                mainModal.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
